@@ -1,4 +1,4 @@
-# Anti-Fraud SQL Analysis — Video Games
+# SQL Analysis — Video Games
 
 Exploratory analysis of cheating patterns across 8 countries (2010–2024)
 using SQL (DuckDB) and Python, oriented toward fraud monitoring use cases.
